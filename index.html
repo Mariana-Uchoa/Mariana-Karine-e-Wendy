@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Açaiteria Mãe & Filho</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- HEADER -->
+<header class="header-banner">
+  <div class="banner-container">
+    <img src="https://alphagel.com.br/wp-content/uploads/2021/08/alphagel_alphagel_image_997.jpeg" class="banner-img" alt="Açaiteria">
+    <div class="banner-texto">
+      <h1>Açaiteria Mãe & Filho</h1>
+      <p class="status">🟢 Aberto</p>
+      <p class="detalhes">Entrega 15-30min • Pedido mínimo R$3,00</p>
+    </div>
+  </div>
+</header>
+
+<!-- NAVEGAÇÃO -->
+<nav class="nav-cards">
+  <a href="#acai">Açaí</a>
+  <a href="#sorvetes">Sorvetes</a>
+</nav>
+
+<!-- CARDÁPIO -->
+<section id="acai">
+  <h2>Açaí</h2>
+  <div class="cards-container">
+    <div class="card">
+      <img src="https://alphagel.com.br/wp-content/uploads/2021/08/alphagel_alphagel_image_997.jpeg" alt="Açaí">
+      <h3>Açaí</h3>
+      <p>Açai cremoso e gostoso</p>
+      <div class="preco">R$12</div>
+      <button onclick="abrirProduto('Açaí','https://alphagel.com.br/wp-content/uploads/2021/08/alphagel_alphagel_image_997.jpeg',12)">Montar Pedido</button>
+    </div>
+    <div class="card">
+      <img src="https://fastacai.com.br/wp-content/uploads/2017/02/26012017105230-856x444.png" alt="Casadinho">
+      <h3>Casadinho com Cupuaçu</h3>
+      <p>Açaí com cupuaçu de dar água na boca</p>
+      <div class="preco">R$12</div>
+      <button onclick="abrirProduto('Casadinho com Cupuaçu','https://fastacai.com.br/wp-content/uploads/2017/02/26012017105230-856x444.png',12)">Montar Pedido</button>
+    </div>
+    <div class="card">
+      <img src="https://p2.trrsf.com/image/fget/cf/1200/1200/middle/images.terra.com/2023/05/03/892761418-cupuacu-1.jpg" alt="Cupuaçu">
+      <h3>Cupuaçu</h3>
+      <p>Cupuaçu de dar água na boca</p>
+      <div class="preco">R$12</div>
+      <button onclick="abrirProduto('Cupuaçu','https://p2.trrsf.com/image/fget/cf/1200/1200/middle/images.terra.com/2023/05/03/892761418-cupuacu-1.jpg',12)">Montar Pedido</button>
+    </div>
+  </div>
+</section>
+
+<section id="sorvetes">
+  <h2>Sorvetes</h2>
+  <div class="cards-container">
+    <div class="card">
+      <img src="https://alphagel.com.br/wp-content/uploads/2021/04/308761-o-que-e-sorvete-de-massa-e-quais-as-diferencas-para-os-outros-1.jpg" alt="Sorvete">
+      <h3>Sorvetes</h3>
+      <p>Sorvetes que dão água na boca</p>
+      <div class="preco">R$12</div>
+      <button onclick="abrirProduto('Sorvete','https://alphagel.com.br/wp-content/uploads/2021/04/308761-o-que-e-sorvete-de-massa-e-quais-as-diferencas-para-os-outros-1.jpg',12)">Montar Pedido</button>
+    </div>
+  </div>
+</section>
+
+<!-- MODAL ADICIONAIS -->
+<div id="modal" class="modal">
+  <div class="modal-content">
+    <span class="fechar" onclick="fecharModal()">✖</span>
+    <h2 id="produtoNome"></h2>
+    <img id="modalImg" src="" alt="Produto" class="img-modal">
+
+    <h3>Tamanho</h3>
+    <select id="tamanho">
+      <option value="">Escolha</option>
+      <option value="12">300ml - R$12</option>
+      <option value="15">400ml - R$15</option>
+      <option value="18">500ml - R$18</option>
+      <option value="30">1L - R$30</option>
+    </select>
+
+    <h3>Adicionais (até 5)</h3>
+    <div id="adicionais" class="grid-cards"></div>
+
+    <h3>Coberturas (até 2)</h3>
+    <div id="coberturas" class="grid-cards"></div>
+
+    <h3>Extras (até 3)</h3>
+    <div id="extras" class="grid-cards"></div>
+
+    <textarea id="obs" placeholder="Comentários e preferências..."></textarea>
+    <button class="btn-add" onclick="adicionar()">Adicionar ao pedido</button>
+  </div>
+</div>
+
+<!-- CARRINHO FIXO -->
+<div class="carrinho" id="carrinho">
+  <h3>Seu Pedido</h3>
+  <ul id="lista"></ul>
+  <p>Total: <strong class="total-text">R$ <span id="total">0</span></strong></p>
+  <button onclick="finalizar()">Enviar para WhatsApp</button>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
+     
